@@ -1,4 +1,4 @@
-# 泡の画像・動画の解析（C1 浮選泡画像 / C3 泡崩壊動画）
+# 泡の画像・動画の解析
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lec-ktsu/foam-image-video-analysis/blob/main/foam_image_video_analysis_c1_c3.ipynb)
 
