@@ -2,7 +2,9 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lec-ktsu/foam-image-video-analysis/blob/main/foam_image_video_analysis_c1_c3.ipynb)
 
-泡の状態を人が目で見て判断している工程を想定し、**熟練者の見た目の判断をカメラ画像・動画から再現できるか**を、公開データセットで検証した Google Colaboratory 用のノートブックです。
+鉱石の浮選、水処理の槽、発酵・化学プロセスなど、泡の状態が処理の良し悪しや異常の前兆を表す工程は多くあります。しかし、その判断は熟練者の目視に頼ることが多く、人による判断のばらつきや常時監視の負担が課題です。このため、カメラ画像で泡の状態を定量的・連続的に診断し、品質管理や泡あふれなどの異常の早期検知、運転の自動化に役立てることが求められています。
+
+このリポジトリは、**熟練者の見た目の判断をカメラ画像・動画から再現できるか**を、公開データセットで検証した Google Colaboratory 用のノートブックです。
 各節は「技術の解説 → コード → 結果の解説」の順に並んでいて、実行済みの出力（表・図）も含んでいます。
 
 - ノートブック: [`foam_image_video_analysis_c1_c3.ipynb`](foam_image_video_analysis_c1_c3.ipynb)（Colab の T4 GPU で全セルを実行済み）
