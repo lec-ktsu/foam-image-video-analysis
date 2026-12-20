@@ -8,7 +8,18 @@
 各節は「技術の解説 → コード → 結果の解説」の順に並んでいて、実行済みの出力（表・図）も含んでいます。
 
 - ノートブック: [`foam_image_video_analysis_c1_c3.ipynb`](foam_image_video_analysis_c1_c3.ipynb)（Colab の T4 GPU で全セルを実行済み）
-- 上の「Open In Colab」から開けます（リポジトリが public の場合）。
+- 上の「Open In Colab」から開けます。
+
+## 解説記事（Qiita）
+
+ノートブックの内容を、Qiita の4本の連載記事で解説しています。
+
+| # | 記事 | 対応する節 |
+|---|---|---|
+| 1 | [泡の画像から「良い泡」を見分ける：気泡の切り分け・解釈できる特徴量・評価の分け方の落とし穴](https://qiita.com/marecho/items/7006e846ba8adc420c37) | 1〜5、11 |
+| 2 | [良い泡だけで学習して悪い泡を見つける：PatchCore による異常検知と「見逃す異常」](https://qiita.com/marecho/items/95265d781c0f0934a92d) | 7、8 |
+| 3 | [熟練者の「なんとなく悪い泡」を数値の基準にする：決定木によるルール化と、説明できる2段階の判定](https://qiita.com/marecho/items/1df999d37eaefda15882) | 9、10 |
+| 4 | [動画から泡が崩れる速さを測る：時空間画像・測れない動画の自動除外・正解値と合わなかった理由](https://qiita.com/marecho/items/5927030a08a0556af07f) | 12〜15 |
 
 ## 内容
 
